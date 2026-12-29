@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101512">
+  <title>RIFT RUN — Last One Standing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Rift Run home"><span class="brand-mark">R</span><span>RIFT<span class="brand-light">RUN</span></span></a>
+      <div class="top-meta"><span class="live-dot"></span> SOLO SURVIVAL <span class="divider">/</span> SECTOR 07</div>
+      <button class="icon-button" id="soundButton" aria-label="Toggle sound effects" title="Toggle sound effects">◖</button>
+    </header>
+
+    <section class="game-layout" aria-label="Rift Run game">
+      <div class="play-column">
+        <div class="arena-wrap">
+          <canvas id="arena" width="1000" height="650" aria-label="Game arena"></canvas>
+          <div class="top-hud">
+            <div class="hud-chip"><span class="eyebrow">ALIVE</span><strong id="aliveValue">11</strong></div>
+            <div class="hud-chip zone-chip"><span class="zone-icon">◉</span><span><span class="eyebrow">SAFE ZONE</span><strong id="zoneValue">01:45</strong></span></div>
+            <div class="hud-chip"><span class="eyebrow">ELIMS</span><strong id="killsValue">0</strong></div>
+          </div>
+          <div class="crosshair-hint" id="crosshairHint">CLICK TO FIRE</div>
+          <div class="start-overlay" id="startOverlay">
+            <div class="overlay-card">
+              <div class="kicker"><span class="live-dot"></span> DROP ZONE OPEN</div>
+              <h1>Last one<br><em>standing.</em></h1>
+              <p>Outplay the squad. Keep inside the shrinking zone. Make it to extraction.</p>
+              <button class="primary-button" id="startButton">DEPLOY <span>↗</span></button>
+              <div class="overlay-foot">11 OPERATORS <span>•</span> SOLO QUEUE <span>•</span> NO RESPAWNS</div>
+            </div>
+          </div>
+          <div class="end-overlay hidden" id="endOverlay">
+            <div class="end-card">
+              <span class="end-kicker" id="endKicker">MATCH COMPLETE</span>
+              <h2 id="endTitle">Extraction secured.</h2>
+              <p id="endSummary"></p>
+              <button class="primary-button" id="againButton">DROP AGAIN <span>↻</span></button>
+            </div>
+          </div>
+          <div class="damage-flash" id="damageFlash"></div>
+        </div>
+        <div class="under-arena">
+          <div class="status-block"><span class="eyebrow">CONDITION</span><div class="health-track"><div class="health-fill" id="healthFill"></div></div><span id="healthLabel">100</span></div>
+          <div class="status-block ammo-block"><span class="eyebrow">EQUIPPED</span><strong>MK-9 <span>·</span> BURST</strong><span class="ammo-count"><b id="ammoValue">24</b><small> / <span id="reserveValue">96</span></small></span><kbd>R</kbd></div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="panel-heading"><div><span class="eyebrow">FIELD REPORT</span><h2>Match intel</h2></div><span class="signal">●●●</span></div>
+        <div class="stats-grid">
+          <div class="stat-card"><span class="eyebrow">SURVIVAL</span><strong id="timeValue">00:00</strong></div>
+          <div class="stat-card"><span class="eyebrow">BEST RUN</span><strong id="bestValue">00:00</strong></div>
+        </div>
+        <div class="map-card">
+          <div class="map-head"><span class="eyebrow">TACTICAL MAP</span><span class="map-live"><i></i> LIVE</span></div>
+          <canvas id="minimap" width="260" height="170" aria-label="Tactical map"></canvas>
+          <div class="map-legend"><span><i class="legend-player"></i> YOU</span><span><i class="legend-enemy"></i> HOSTILE</span><span><i class="legend-zone"></i> ZONE</span></div>
+        </div>
+        <div class="intel-card"><div class="intel-title"><span class="alert-mark">!</span><span id="intelTitle">ZONE UPDATE</span></div><p id="intelText">Stay sharp. The safe zone will begin closing soon.</p></div>
+        <div class="controls-card">
+          <div class="control-head"><span class="eyebrow">FIELD CONTROLS</span><span class="control-tag">PC</span></div>
+          <div class="control-row"><div class="key-cluster"><kbd>W</kbd><span><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></div><span>Move</span></div>
+          <div class="control-row"><kbd class="wide-key">MOUSE</kbd><span>Aim and fire</span></div>
+          <div class="control-row"><kbd>R</kbd><span>Reload</span></div>
+          <div class="control-row"><kbd>E</kbd><span>Pick up nearby supply</span></div>
+        </div>
+        <div class="tip-line"><span>✦</span> The edge takes damage. Keep moving.</div>
+      </aside>
+    </section>
+    <footer><span>RIFT RUN <span class="footer-muted">/ ORIGINAL SOLO SURVIVAL GAME</span></span><span>MOVE SMART. STAY IN THE LIGHT.</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
