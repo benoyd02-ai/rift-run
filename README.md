@@ -1,15 +1,29 @@
-# RIFT RUN
+# Rift Run
 
-An original, single-player browser battle royale. Ten opponents, a closing safe zone, supply crates, and no respawns.
+**An original solo survival game.** Drop into a procedural forest, outlast ten opponents, collect supplies, and stay inside the closing safe zone.
 
 ## Play
 
-Open `index.html` in a modern desktop browser and select **Deploy**.
+[Play Rift Run live](https://benoyd02-ai.github.io/rift-run/)
 
-- Move with **WASD** or the arrow keys.
-- Aim with the mouse and click to fire. **Space** also fires in the direction you are facing.
-- Press **R** to reload.
-- Press **E** near a supply crate to pick it up.
-- Stay inside the bright safe-zone boundary. The outer area drains health.
+## Controls
 
-The game runs locally and saves your best survival time in this browser. It uses original canvas art and generated sound effects.
+- **WASD** or arrow keys: move
+- **Mouse** and click: aim and fire
+- **Space**: fire toward your current aim
+- **R**: reload
+- **E**: pick up a nearby supply crate
+
+## Features
+
+- Ten AI opponents and a shrinking safe zone
+- Procedurally placed trees, rocks, ground cover, fog, and a winding stream
+- Health, ammo, reloads, supply drops, hit sparks, and survival-time records
+- Responsive canvas graphics and generated sound effects
+- Runs locally in a modern desktop browser; best time is saved in local browser storage
+
+Built with HTML, CSS, and vanilla JavaScript canvas.
+
+## Connect
+
+[Benoy Das on GitHub](https://github.com/benoyd02-ai) · [LinkedIn](https://www.linkedin.com/in/benoy-das-278764432)
